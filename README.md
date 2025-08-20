@@ -1,2 +1,2 @@
-## Hi there 👋
-## I am Bhanu
+Hi there 👋
+I am *Bhanu*
